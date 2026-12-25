@@ -1,12 +1,39 @@
-# Hi, I'm Ganesh Gavane
+# 💫 About Me:
 
-Frontend Engineer specializing in **React.js, TypeScript, and modern web architecture**.  
-Currently building corporate digital banking web applications in Bengaluru, with 3+ years of experience shipping high-density SaaS and FinTech products.
+- 🔭 Frontend Engineer at **ALP Tech**, building corporate digital banking web applications in Bengaluru
+- 💻 3+ years of experience shipping high-density **React.js & TypeScript** SaaS and FinTech products
+- 🌱 Focused on Micro-Frontends, performance optimization, and accessible design systems (WCAG 2.1 AA)
+- 📍 Bengaluru, India (Open to Bengaluru / Pune / Remote)
 
-### Focus Areas
-- **Architecture:** Micro-Frontends (Module Federation), monorepos, design systems, state management (Redux Toolkit, TanStack Query, Zustand)
-- **Performance & Reliability:** DOM virtualization, async serialization, Service Worker caching, API schema adapters, WCAG 2.1 AA
-- **Testing & Tooling:** Jest, React Testing Library, Playwright, Vite, Rollup, CI/CD
+# 🌐 Socials:
 
-### Connect
-- **Location:** Bengaluru, India (Open to Bengaluru / Pune / Remote)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/your-handle)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/GaneshGavane9282)
+
+# 💻 Tech Stack:
+
+![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Next JS](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux_Toolkit-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
+![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=react-query&logoColor=white)
+![Ant Design](https://img.shields.io/badge/Ant_Design-%230170FE.svg?style=for-the-badge&logo=ant-design&logoColor=white)
+![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+![Webpack](https://img.shields.io/badge/Webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black)
+![RollupJS](https://img.shields.io/badge/RollupJS-ef3335?style=for-the-badge&logo=rollup.js&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-%23C21325.svg?style=for-the-badge&logo=jest&logoColor=white)
+![Testing Library](https://img.shields.io/badge/Testing_Library-%23E33332.svg?style=for-the-badge&logo=testing-library&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-%232EAD33.svg?style=for-the-badge&logo=playwright&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+# 📊 GitHub Stats:
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=GaneshGavane9282&theme=dark)](https://git.io/streak-stats)
