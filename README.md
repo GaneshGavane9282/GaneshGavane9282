@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="./assets/poster.webp" width="100%" alt="GANESHPOOL movie poster. A GaneshGavane9282 production. Maximum effort. Zero mercy for unvirtualized lists. Directed by Ganesh Gavane, written by caffeine and tsc --strict." />
+  <img src="./assets/banner.webp" width="100%" alt="GANESHPOOL. Ganesh Gavane, Frontend Engineer at ALP Tech. React, TypeScript, Micro-Frontends, 3+ years." />
 </p>
-
-<p align="center"><em>"Yes, you're reading a GitHub profile. No, I'm not explaining the username, unless you're hiring."</em></p>
 
 <p align="center">
   <img src="./assets/terminal.svg" width="100%" alt="Terminal card with an ASCII portrait of Ganesh Gavane, Frontend Engineer at ALP Tech, Bengaluru" />
 </p>
+
+<p align="center"><em>"Yes, you're reading a GitHub profile. No, I'm not explaining the username, unless you're hiring."</em></p>
 
 <h3 align="center"><img src="./assets/h-showing.svg" width="100%" alt="Now Showing" /></h3>
 
@@ -64,4 +64,8 @@ Breaking the fourth wall of your GitHub feed: I'm **GaneshPool**, a frontend eng
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ganesh-gavane/"><img src="./assets/ticket.svg" width="100%" alt="Admit one recruiter. Hire the Merc. Open to Bengaluru, Pune, Remote. Connect on LinkedIn." /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/poster.webp" width="100%" alt="GANESHPOOL movie poster. A GaneshGavane9282 production. Maximum effort. Zero mercy for unvirtualized lists. Directed by Ganesh Gavane, written by caffeine and tsc --strict." />
 </p>
