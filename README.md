@@ -4,7 +4,7 @@
 - 💻 3+ years of experience shipping high-density **React.js & TypeScript** SaaS and FinTech products
 - 🌱 Focused on Micro-Frontends, performance optimization, and accessible design systems (WCAG 2.1 AA)
 - 📍 Bengaluru, India (Open to Bengaluru / Pune / Remote)
-
+> *"Practice makes progress, and no matter what breaks along the way—we're the ones who ship the fix."*
 # 🌐 Socials:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganesh-gavane/)
