@@ -1,20 +1,60 @@
-# 💫 About Me:
+<div align="center">
 
-- 🔭 Frontend Engineer at **ALP Tech**, building corporate digital banking web applications in Bengaluru
-- 💻 3+ years of experience shipping high-density **React.js & TypeScript** SaaS and FinTech products
-- 🌱 Focused on Micro-Frontends, performance optimization, and accessible design systems (WCAG 2.1 AA)
-- 📍 Bengaluru, India (Open to Bengaluru / Pune / Remote)
+### 🎬 A <code>GANESHGAVANE9282</code> PRODUCTION 🎬
 
-## ✍️ My Motto:
+# 🔴 GANESHPOOL 🔴
+### *MAXIMUM EFFORT. ZERO MERCY FOR UNVIRTUALIZED LISTS.*
 
-![My Motto](./quote.svg)
+> *"Yes, you're reading a GitHub profile. No, I'm not explaining the username—unless you're hiring."*
 
-# 🌐 Socials:
+</div>
+
+---
+
+### 🎟️ Now Showing
+Breaking the fourth wall of your GitHub feed: I'm **GaneshPool**, a frontend engineer at **ALP Tech** armed with **React**, **TypeScript**, and **micro-frontends**—shipping fast, resilient UIs with maximum effort and zero patience for sneaky bugs.
+
+- 🔭 **Lead Role:** Frontend Engineer at **ALP Tech**, building corporate digital banking web applications in Bengaluru
+- 💻 **Track Record:** 3+ years shipping high-density **React.js & TypeScript** SaaS and FinTech products
+- 🌱 **Special Effects:** Micro-Frontends, performance optimization, and accessible design systems (WCAG 2.1 AA)
+- 📍 **Location:** Bengaluru, India *(Open to Bengaluru / Pune / Remote)*
+
+---
+
+### ✍️ Post-Credits Motto
+<div align="center">
+
+> *"Maximum effort on the UI, zero mercy for unvirtualized lists, and still waiting for someone to explain why my CSS worked on the first try."*  
+> — **@GaneshPool**, Merc with a Keyboard
+
+<!-- ![My Motto](./quote.svg) -->
+
+</div>
+
+---
+
+### 🎞️ Official Billing Block
+<div align="center">
+
+<sub>
+**DIRECTED BY** GANESH GAVANE &nbsp;•&nbsp; **WRITTEN BY** CAFFEINE &amp; `tsc --strict` &nbsp;•&nbsp; **STUNT DOUBLE** `useMemo`<br/>
+**VISUAL EFFECTS** MICRO-FRONTENDS &amp; DOM VIRTUALIZATION &nbsp;•&nbsp; **SOUNDTRACK** MECHANICAL KEYSWITCHES &nbsp;•&nbsp; **DISTRIBUTED BY** `main`
+</sub>
+
+</div>
+
+---
+
+### 🌐 Cast & Socials
+<div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganesh-gavane/)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/GaneshGavane9282)
 
-# 💻 Tech Stack:
+</div>
+
+### 💻 Tech Stack
+<div align="center">
 
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
@@ -38,6 +78,11 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-# 📊 GitHub Stats:
+</div>
+
+### 📊 Box Office & GitHub Stats
+<div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=GaneshGavane9282&theme=dark)](https://git.io/streak-stats)
+
+</div>
